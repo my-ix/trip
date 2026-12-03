@@ -1,7 +1,8 @@
-// Editorial starter directory. No opening hours, prices or live availability are asserted.
-// Coordinates and visit lengths are approximate planning inputs, not surveyed routes.
-export const REVIEW_DATE = '2026-12-03';
+import catalogue from './catalog/places.json' with {type:'json'};
+import {publicPlaces} from './catalogue.mjs';
+export const REVIEW_DATE='2026-12-03';
 const guide='https://ebrochures.malaysia.travel/en/malaysia-travel-guide/';
+const referencePoints={"Kuala Lumpur":{"lat":3.1478,"lng":101.6937},"Selangor":{"lat":3.2379,"lng":101.6831},"Negeri Sembilan":{"lat":2.7105,"lng":101.932},"Putrajaya":{"lat":2.936,"lng":101.689},"Melaka":{"lat":2.194,"lng":102.249},"Johor":{"lat":1.458,"lng":103.751},"Perak":{"lat":4.597,"lng":101.076},"Penang":{"lat":5.416,"lng":100.338},"Kedah":{"lat":6.371,"lng":99.672},"Perlis":{"lat":6.644,"lng":100.204},"Pahang":{"lat":3.807,"lng":103.327},"Terengganu":{"lat":5.335,"lng":103.137},"Kelantan":{"lat":6.132,"lng":102.239},"Sabah":{"lat":5.96,"lng":116.073},"Sarawak":{"lat":1.553,"lng":110.344},"Labuan":{"lat":5.286,"lng":115.261}};
 export const states=[
  ['Kuala Lumpur','peninsula','Bukit Bintang or KLCC','City hotels and serviced apartments close to rail stations.'],
  ['Selangor','peninsula','Shah Alam or Petaling Jaya','Choose accommodation near the part of this large state you are visiting.'],
@@ -19,59 +20,8 @@ export const states=[
  ['Sabah','sabah','Kota Kinabalu','City stays for this route; reserve separate days for islands and mountain trips.'],
  ['Sarawak','sarawak','Kuching','Riverfront or city accommodation for this Kuching-focused collection.'],
  ['Labuan','labuan','Bandar Labuan','Town hotels with access to island transport.']
-].map(([name,region,base,stay])=>({name,region,base,stay,source:guide}));
-const rows=[
- ['Kuala Lumpur','Merdeka Square','Heritage','City centre',3.1478,101.6937,75,'A heritage walk around the city’s civic heart.'],
- ['Kuala Lumpur','KLCC Park','Hangout','KLCC',3.155,101.715,90,'Green space beneath the city skyline.'],
- ['Kuala Lumpur','Jalan Alor','Food','Bukit Bintang',3.1458,101.7086,90,'Explore a busy food street. Check each stall for dietary suitability.'],
- ['Kuala Lumpur','Islamic Arts Museum Malaysia','Attraction','Lake Gardens',3.1418,101.69,120,'Make time for galleries of Islamic art and design.'],
- ['Selangor','Batu Caves','Heritage','Gombak',3.2379,101.6831,120,'A Hindu temple complex with a steep stair climb. Dress respectfully.'],
- ['Selangor','Sultan Salahuddin Abdul Aziz Mosque','Heritage','Shah Alam',3.0784,101.5207,75,'Explore the architecture; confirm visitor hours and dress requirements.'],
- ['Selangor','Sekinchan','Nature','Sekinchan',3.508,101.105,150,'A rural stop among paddy landscapes. Crop conditions vary by season.'],
- ['Negeri Sembilan','Negeri Sembilan State Museum','Heritage','Seremban',2.7105,101.932,90,'Discover regional heritage and Minangkabau-inspired architecture.'],
- ['Negeri Sembilan','Seremban town food walk','Food','Seremban',2.7258,101.938,90,'Look for local specialities and check ingredients with vendors.'],
- ['Negeri Sembilan','Port Dickson waterfront','Hangout','Port Dickson',2.522,101.795,120,'Leave time for a relaxed coastal walk.'],
- ['Putrajaya','Putra Mosque','Heritage','Presint 1',2.936,101.689,75,'A lakeside landmark. Confirm access for visitors and appropriate clothing.'],
- ['Putrajaya','Putrajaya Botanical Garden','Nature','Presint 1',2.948,101.687,120,'A gentle outdoor break among landscaped gardens.'],
- ['Putrajaya','Putrajaya Lake','Hangout','Putrajaya',2.927,101.684,90,'Walk beside the lake; check any boat activities separately.'],
- ['Melaka','Dutch Square','Heritage','Historic centre',2.194,102.249,90,'Explore the historic civic square and surrounding streets.'],
- ['Melaka','Porta de Santiago (A Famosa)','Heritage','Historic centre',2.1918,102.2502,60,'Visit the surviving gateway of Melaka’s old fortress.'],
- ['Melaka','Jonker Street','Food','Historic centre',2.196,102.247,90,'Heritage shophouses and local food; night-market days need checking.'],
- ['Melaka','Melaka River walk','Hangout','Historic centre',2.196,102.25,90,'Follow the riverside on foot and take a slower look at the city.'],
- ['Johor','Sultan Abu Bakar State Mosque','Heritage','Johor Bahru',1.458,103.751,75,'A hilltop mosque; check visitor access and prayer-time restrictions.'],
- ['Johor','Jalan Tan Hiok Nee','Food','Johor Bahru',1.456,103.764,90,'Explore a heritage street with cafés and local food.'],
- ['Johor','Johor Bahru waterfront','Hangout','Johor Bahru',1.462,103.747,90,'A relaxed city waterfront stop; choose a safe public walking area.'],
- ['Perak','Ipoh Old Town','Heritage','Ipoh',4.597,101.076,120,'Walk between old shophouses and the city’s heritage streets.'],
- ['Perak','Ipoh white coffee trail','Food','Ipoh',4.595,101.077,75,'Try the city’s coffee culture. Check opening days with individual shops.'],
- ['Perak','Kek Lok Tong','Nature','Ipoh',4.559,101.12,120,'A limestone cave temple with garden surroundings.'],
- ['Penang','George Town heritage walk','Heritage','George Town',5.416,100.338,150,'Explore historic streets in the UNESCO-listed city.'],
- ['Penang','Kek Lok Si','Heritage','Air Itam',5.402,100.277,120,'A hillside Buddhist temple complex; respect worship areas.'],
- ['Penang','Gurney Drive food area','Food','George Town',5.437,100.31,90,'Browse hawker food; verify individual vendors and dietary needs.'],
- ['Penang','Penang Hill','Nature','Air Itam',5.425,100.269,180,'A hilltop outing that needs extra time for transport and queues.'],
- ['Kedah','Langkawi SkyCab area','Attraction','Langkawi',6.371,99.672,180,'A mountain cable-car outing; check weather, tickets and operating status.'],
- ['Kedah','Pantai Cenang','Hangout','Langkawi',6.291,99.726,120,'Beachside time at your own pace. Check sea and weather conditions.'],
- ['Kedah','Kuah food and town walk','Food','Langkawi',6.315,99.851,90,'Explore the island’s main town and local eating options.'],
- ['Perlis','Gua Kelam','Nature','Kaki Bukit',6.644,100.204,120,'A limestone cave outing; verify access before you travel.'],
- ['Perlis','Kuala Perlis waterfront','Hangout','Kuala Perlis',6.4,100.13,90,'A slower waterfront stop in the coastal town.'],
- ['Perlis','Kangar food walk','Food','Kangar',6.441,100.198,90,'Discover local food in the state capital.'],
- ['Pahang','Sultan Ahmad Shah State Mosque','Heritage','Kuantan',3.807,103.327,75,'A city-centre landmark; confirm public visiting arrangements.'],
- ['Pahang','Teluk Cempedak','Nature','Kuantan',3.813,103.373,120,'A coastal walk and beach stop near Kuantan.'],
- ['Pahang','Kuantan town food walk','Food','Kuantan',3.809,103.326,90,'Explore local cafés and dishes around town.'],
- ['Terengganu','Pasar Payang','Food','Kuala Terengganu',5.335,103.137,120,'A market stop for local food, textiles and crafts.'],
- ['Terengganu','Terengganu State Museum','Heritage','Kuala Terengganu',5.318,103.102,150,'Set aside time for the state’s cultural collections.'],
- ['Terengganu','Kampung Cina','Hangout','Kuala Terengganu',5.333,103.133,90,'Explore heritage streets and riverside surroundings.'],
- ['Kelantan','Siti Khadijah Market','Food','Kota Bharu',6.132,102.239,120,'A colourful market with local produce, snacks and specialities.'],
- ['Kelantan','Istana Jahar','Heritage','Kota Bharu',6.134,102.238,90,'Explore Kelantan’s traditions; confirm exhibition access first.'],
- ['Kelantan','Pantai Cahaya Bulan','Hangout','Kota Bharu',6.226,102.281,90,'An unhurried coastal stop; sea conditions can be rough.'],
- ['Sabah','Sabah State Museum','Heritage','Kota Kinabalu',5.96,116.073,120,'An introduction to Sabah’s history and cultural heritage.'],
- ['Sabah','Tanjung Aru Beach','Hangout','Kota Kinabalu',5.949,116.047,120,'Leave room for a coastal evening; sunsets depend on weather.'],
- ['Sabah','Kota Kinabalu waterfront food area','Food','Kota Kinabalu',5.978,116.071,90,'Explore town food options and verify vendor opening hours.'],
- ['Sarawak','Borneo Cultures Museum','Heritage','Kuching',1.553,110.344,150,'Make time for galleries introducing Borneo’s cultures.'],
- ['Sarawak','Kuching Waterfront','Hangout','Kuching',1.56,110.346,90,'A riverside walk through the city centre.'],
- ['Sarawak','Kuching food walk','Food','Kuching',1.557,110.346,90,'Look for Sarawak laksa and other local dishes; verify ingredients.'],
- ['Sarawak','Sarawak Cultural Village','Attraction','Damai',1.749,110.316,210,'A cultural outing outside Kuching; check programmes and transport.'],
- ['Labuan','Labuan War Cemetery','Heritage','Labuan',5.286,115.261,75,'A quiet place of remembrance. Visit respectfully.'],
- ['Labuan','The Chimney','Heritage','Labuan',5.382,115.25,90,'Explore a distinctive island heritage landmark.'],
- ['Labuan','Labuan town food walk','Food','Bandar Labuan',5.278,115.242,90,'A flexible stop for local cafés and food.']
-];
-export const places=rows.map(([state,name,kind,city,lat,lng,minutes,description],index)=>({id:'p'+index,state,name,kind,city,lat,lng,minutes,description,source:state==='Selangor'&&name==='Batu Caves'?'https://www.malaysia.travel/explore/batu-caves':guide}));
+].map(([name,region,base,stay])=>({name,region,base,stay,source:guide,...referencePoints[name]}));
+
+export const allPlaces=publicPlaces(catalogue,states);
+export const places=allPlaces.filter(p=>!p.types.includes('Accommodation'));
+export const accommodations=allPlaces.filter(p=>p.types.includes('Accommodation'));

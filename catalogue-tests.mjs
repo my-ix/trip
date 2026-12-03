@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import catalogue from './catalog/places.json' with {type:'json'};
+import example from './catalog/example-place.json' with {type:'json'};
+import {validateCatalogue,publicPlaces,addressText,feeLines} from './catalogue.mjs';
+import {states} from './data.mjs';
+import {createWorker} from './worker/index.mjs';
+const copy=v=>JSON.parse(JSON.stringify(v));
+assert.equal(validateCatalogue(catalogue).places.length,52);
+assert.equal(catalogue.places.find(p=>p.name==='Langkawi SkyCab area').address.postalCode,'07000');
+assert(catalogue.places.every(p=>p.fees.status==='unknown'));
+const updated=copy(catalogue),record=copy(example);record.active=true;updated.places.push(record);
+assert.equal(publicPlaces(updated,states).length,53);
+assert(publicPlaces(updated,states).find(p=>p.id===record.id).approximateLocation);
+assert(addressText(record.address).includes('07000'));
+assert(feeLines(record.fees).some(s=>s.includes('RM 0.00')));
+assert(feeLines(record.fees).some(s=>s.includes('Foreign visitors')));
+assert(feeLines(record.fees).some(s=>s.includes('ages 60+')));
+assert.deepEqual(feeLines({status:'unknown'}),['Fees not confirmed']);
+record.active=false;updated.places[52]=record;assert.equal(publicPlaces(updated,states).length,52);
+record.active=true;record.types=['Accommodation'];updated.places[52]=record;
+assert.equal(publicPlaces(updated,states).filter(p=>p.types.includes('Accommodation')).length,1);
+assert(!publicPlaces(updated,states).filter(p=>!p.types.includes('Accommodation')).some(p=>p.id===record.id));
+for(const edit of [p=>p.address.postalCode='7000',p=>p.address.postalCode=7000,p=>p.address.state='Unknown',p=>p.website='javascript:alert(1)',p=>p.fees.rates[0].amount=-1,p=>p.fees.rates[0].amount=1.001,p=>p.fees.rates[0].ageMin=90,p=>p.fees.status='free',p=>p.coordinates.latitude=100,p=>p.coordinates.longitude=10,p=>p.visitMinutes=0]){
+ const invalid={schemaVersion:1,places:[copy(example)]};edit(invalid.places[0]);assert.throws(()=>validateCatalogue(invalid));
+}
+assert.throws(()=>validateCatalogue({schemaVersion:1,places:[copy(example),copy(example)]}));
+const request=name=>new Request('https://example.com/advice',{method:'POST',headers:{Origin:'https://trip.null.my','Content-Type':'application/json'},body:JSON.stringify({route:['Kedah'],places:[name],start:'2027-01-01',end:'2027-01-03',pace:'balanced',transport:'car'})});
+const fixture={schemaVersion:1,places:[{...copy(example),active:true}]};
+const ai={AI:{run:async()=>({response:'Check official hours and weather.'})}};
+const worker=createWorker(async()=>fixture);
+assert.equal((await worker.fetch(request(example.name),ai)).status,200);
+fixture.places[0].active=false;assert.equal((await worker.fetch(request(example.name),ai)).status,400);
+assert.equal((await createWorker(async()=>{throw Error('Unavailable');}).fetch(request(example.name),ai)).status,503);
+console.log('Passed: catalogue migration, leading-zero postal codes, unknown fees, visitor/age rates, hiding, accommodations, invalid records, dynamic AI catalogue and service fallback.');

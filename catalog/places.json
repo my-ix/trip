@@ -1,0 +1,1877 @@
+{
+  "schemaVersion": 1,
+  "places": [
+    {
+      "id": "p0",
+      "active": true,
+      "name": "Merdeka Square",
+      "description": "A heritage walk around the city’s civic heart.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Jalan Raja",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kuala Lumpur",
+        "district": "",
+        "state": "Kuala Lumpur",
+        "country": "Malaysia",
+        "isArea": false,
+        "sourceUrl": "https://www.visitselangor.com/dataran-merdeka-independence-square/"
+      },
+      "coordinates": {
+        "latitude": 3.1478,
+        "longitude": 101.6937
+      },
+      "visitMinutes": 75,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p1",
+      "active": true,
+      "name": "KLCC Park",
+      "description": "Green space beneath the city skyline.",
+      "types": [
+        "Hangout"
+      ],
+      "address": {
+        "line1": "KLCC Park",
+        "line2": "",
+        "postalCode": "",
+        "city": "KLCC",
+        "district": "",
+        "state": "Kuala Lumpur",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 3.155,
+        "longitude": 101.715
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p2",
+      "active": true,
+      "name": "Jalan Alor",
+      "description": "Explore a busy food street. Check each stall for dietary suitability.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Jalan Alor",
+        "line2": "Bukit Bintang",
+        "postalCode": "50200",
+        "city": "Kuala Lumpur",
+        "district": "",
+        "state": "Kuala Lumpur",
+        "country": "Malaysia",
+        "isArea": false,
+        "sourceUrl": "https://www.malaysia.travel/explore/top-places-to-visit-in-kuala-lumpur"
+      },
+      "coordinates": {
+        "latitude": 3.1458,
+        "longitude": 101.7086
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p3",
+      "active": true,
+      "name": "Islamic Arts Museum Malaysia",
+      "description": "Make time for galleries of Islamic art and design.",
+      "types": [
+        "Attraction"
+      ],
+      "address": {
+        "line1": "Jalan Lembah Perdana",
+        "line2": "",
+        "postalCode": "50480",
+        "city": "Kuala Lumpur",
+        "district": "",
+        "state": "Kuala Lumpur",
+        "country": "Malaysia",
+        "isArea": false,
+        "sourceUrl": "https://iamm.org.my/visit-us"
+      },
+      "coordinates": {
+        "latitude": 3.1418,
+        "longitude": 101.69
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p4",
+      "active": true,
+      "name": "Batu Caves",
+      "description": "A Hindu temple complex with a steep stair climb. Dress respectfully.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Batu Caves",
+        "line2": "",
+        "postalCode": "68100",
+        "city": "Batu Caves",
+        "district": "Gombak",
+        "state": "Selangor",
+        "country": "Malaysia",
+        "isArea": false,
+        "sourceUrl": "https://tourismkl.com/en/see/batu-caves/"
+      },
+      "coordinates": {
+        "latitude": 3.2379,
+        "longitude": 101.6831
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://www.malaysia.travel/explore/batu-caves",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p5",
+      "active": true,
+      "name": "Sultan Salahuddin Abdul Aziz Mosque",
+      "description": "Explore the architecture; confirm visitor hours and dress requirements.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Sultan Salahuddin Abdul Aziz Mosque",
+        "line2": "",
+        "postalCode": "",
+        "city": "Shah Alam",
+        "district": "",
+        "state": "Selangor",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 3.0784,
+        "longitude": 101.5207
+      },
+      "visitMinutes": 75,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p6",
+      "active": true,
+      "name": "Sekinchan",
+      "description": "A rural stop among paddy landscapes. Crop conditions vary by season.",
+      "types": [
+        "Nature"
+      ],
+      "address": {
+        "line1": "Sekinchan",
+        "line2": "",
+        "postalCode": "",
+        "city": "Sekinchan",
+        "district": "",
+        "state": "Selangor",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 3.508,
+        "longitude": 101.105
+      },
+      "visitMinutes": 150,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p7",
+      "active": true,
+      "name": "Negeri Sembilan State Museum",
+      "description": "Discover regional heritage and Minangkabau-inspired architecture.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Kompleks Taman Seni Budaya",
+        "line2": "Jalan Sungai Ujong",
+        "postalCode": "70200",
+        "city": "Seremban",
+        "district": "Seremban",
+        "state": "Negeri Sembilan",
+        "country": "Malaysia",
+        "isArea": false,
+        "sourceUrl": "https://lmns.ns.gov.my/index.php/bantuan/soalan-lazim"
+      },
+      "coordinates": {
+        "latitude": 2.7105,
+        "longitude": 101.932
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p8",
+      "active": true,
+      "name": "Seremban town food walk",
+      "description": "Look for local specialities and check ingredients with vendors.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Seremban town food walk",
+        "line2": "",
+        "postalCode": "",
+        "city": "Seremban",
+        "district": "",
+        "state": "Negeri Sembilan",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 2.7258,
+        "longitude": 101.938
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p9",
+      "active": true,
+      "name": "Port Dickson waterfront",
+      "description": "Leave time for a relaxed coastal walk.",
+      "types": [
+        "Hangout"
+      ],
+      "address": {
+        "line1": "Port Dickson waterfront",
+        "line2": "",
+        "postalCode": "",
+        "city": "Port Dickson",
+        "district": "",
+        "state": "Negeri Sembilan",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 2.522,
+        "longitude": 101.795
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p10",
+      "active": true,
+      "name": "Putra Mosque",
+      "description": "A lakeside landmark. Confirm access for visitors and appropriate clothing.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Putra Mosque",
+        "line2": "",
+        "postalCode": "",
+        "city": "Presint 1",
+        "district": "",
+        "state": "Putrajaya",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 2.936,
+        "longitude": 101.689
+      },
+      "visitMinutes": 75,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p11",
+      "active": true,
+      "name": "Putrajaya Botanical Garden",
+      "description": "A gentle outdoor break among landscaped gardens.",
+      "types": [
+        "Nature"
+      ],
+      "address": {
+        "line1": "Putrajaya Botanical Garden",
+        "line2": "",
+        "postalCode": "",
+        "city": "Presint 1",
+        "district": "",
+        "state": "Putrajaya",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 2.948,
+        "longitude": 101.687
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p12",
+      "active": true,
+      "name": "Putrajaya Lake",
+      "description": "Walk beside the lake; check any boat activities separately.",
+      "types": [
+        "Hangout"
+      ],
+      "address": {
+        "line1": "Putrajaya Lake",
+        "line2": "",
+        "postalCode": "",
+        "city": "Putrajaya",
+        "district": "",
+        "state": "Putrajaya",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 2.927,
+        "longitude": 101.684
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p13",
+      "active": true,
+      "name": "Dutch Square",
+      "description": "Explore the historic civic square and surrounding streets.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Dutch Square",
+        "line2": "",
+        "postalCode": "",
+        "city": "Historic centre",
+        "district": "",
+        "state": "Melaka",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 2.194,
+        "longitude": 102.249
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p14",
+      "active": true,
+      "name": "Porta de Santiago (A Famosa)",
+      "description": "Visit the surviving gateway of Melaka’s old fortress.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Porta de Santiago (A Famosa)",
+        "line2": "",
+        "postalCode": "",
+        "city": "Historic centre",
+        "district": "",
+        "state": "Melaka",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 2.1918,
+        "longitude": 102.2502
+      },
+      "visitMinutes": 60,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p15",
+      "active": true,
+      "name": "Jonker Street",
+      "description": "Heritage shophouses and local food; night-market days need checking.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Jonker Street",
+        "line2": "",
+        "postalCode": "",
+        "city": "Historic centre",
+        "district": "",
+        "state": "Melaka",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 2.196,
+        "longitude": 102.247
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p16",
+      "active": true,
+      "name": "Melaka River walk",
+      "description": "Follow the riverside on foot and take a slower look at the city.",
+      "types": [
+        "Hangout"
+      ],
+      "address": {
+        "line1": "Melaka River walk",
+        "line2": "",
+        "postalCode": "",
+        "city": "Historic centre",
+        "district": "",
+        "state": "Melaka",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 2.196,
+        "longitude": 102.25
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p17",
+      "active": true,
+      "name": "Sultan Abu Bakar State Mosque",
+      "description": "A hilltop mosque; check visitor access and prayer-time restrictions.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Sultan Abu Bakar State Mosque",
+        "line2": "",
+        "postalCode": "",
+        "city": "Johor Bahru",
+        "district": "",
+        "state": "Johor",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 1.458,
+        "longitude": 103.751
+      },
+      "visitMinutes": 75,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p18",
+      "active": true,
+      "name": "Jalan Tan Hiok Nee",
+      "description": "Explore a heritage street with cafés and local food.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Jalan Tan Hiok Nee",
+        "line2": "",
+        "postalCode": "",
+        "city": "Johor Bahru",
+        "district": "",
+        "state": "Johor",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 1.456,
+        "longitude": 103.764
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p19",
+      "active": true,
+      "name": "Johor Bahru waterfront",
+      "description": "A relaxed city waterfront stop; choose a safe public walking area.",
+      "types": [
+        "Hangout"
+      ],
+      "address": {
+        "line1": "Johor Bahru waterfront",
+        "line2": "",
+        "postalCode": "",
+        "city": "Johor Bahru",
+        "district": "",
+        "state": "Johor",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 1.462,
+        "longitude": 103.747
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p20",
+      "active": true,
+      "name": "Ipoh Old Town",
+      "description": "Walk between old shophouses and the city’s heritage streets.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Ipoh Old Town",
+        "line2": "",
+        "postalCode": "",
+        "city": "Ipoh",
+        "district": "",
+        "state": "Perak",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 4.597,
+        "longitude": 101.076
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p21",
+      "active": true,
+      "name": "Ipoh white coffee trail",
+      "description": "Try the city’s coffee culture. Check opening days with individual shops.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Ipoh white coffee trail",
+        "line2": "",
+        "postalCode": "",
+        "city": "Ipoh",
+        "district": "",
+        "state": "Perak",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 4.595,
+        "longitude": 101.077
+      },
+      "visitMinutes": 75,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p22",
+      "active": true,
+      "name": "Kek Lok Tong",
+      "description": "A limestone cave temple with garden surroundings.",
+      "types": [
+        "Nature"
+      ],
+      "address": {
+        "line1": "Kek Lok Tong",
+        "line2": "",
+        "postalCode": "",
+        "city": "Ipoh",
+        "district": "",
+        "state": "Perak",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 4.559,
+        "longitude": 101.12
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p23",
+      "active": true,
+      "name": "George Town heritage walk",
+      "description": "Explore historic streets in the UNESCO-listed city.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "George Town heritage walk",
+        "line2": "",
+        "postalCode": "",
+        "city": "George Town",
+        "district": "",
+        "state": "Penang",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 5.416,
+        "longitude": 100.338
+      },
+      "visitMinutes": 150,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p24",
+      "active": true,
+      "name": "Kek Lok Si",
+      "description": "A hillside Buddhist temple complex; respect worship areas.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Kek Lok Si",
+        "line2": "",
+        "postalCode": "",
+        "city": "Air Itam",
+        "district": "",
+        "state": "Penang",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 5.402,
+        "longitude": 100.277
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p25",
+      "active": true,
+      "name": "Gurney Drive food area",
+      "description": "Browse hawker food; verify individual vendors and dietary needs.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Gurney Drive food area",
+        "line2": "",
+        "postalCode": "",
+        "city": "George Town",
+        "district": "",
+        "state": "Penang",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 5.437,
+        "longitude": 100.31
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p26",
+      "active": true,
+      "name": "Penang Hill",
+      "description": "A hilltop outing that needs extra time for transport and queues.",
+      "types": [
+        "Mountain"
+      ],
+      "address": {
+        "line1": "Penang Hill",
+        "line2": "",
+        "postalCode": "",
+        "city": "Air Itam",
+        "district": "",
+        "state": "Penang",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 5.425,
+        "longitude": 100.269
+      },
+      "visitMinutes": 180,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p27",
+      "active": true,
+      "name": "Langkawi SkyCab area",
+      "description": "A mountain cable-car outing; check weather, tickets and operating status.",
+      "types": [
+        "Attraction"
+      ],
+      "address": {
+        "line1": "Cable Car Station, Oriental Village",
+        "line2": "Burau Bay",
+        "postalCode": "07000",
+        "city": "Langkawi",
+        "district": "Langkawi",
+        "state": "Kedah",
+        "country": "Malaysia",
+        "isArea": false,
+        "sourceUrl": "https://panoramalangkawi.com/contact-us/"
+      },
+      "coordinates": {
+        "latitude": 6.371,
+        "longitude": 99.672
+      },
+      "visitMinutes": 180,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p28",
+      "active": true,
+      "name": "Pantai Cenang",
+      "description": "Beachside time at your own pace. Check sea and weather conditions.",
+      "types": [
+        "Beach"
+      ],
+      "address": {
+        "line1": "Pantai Cenang",
+        "line2": "",
+        "postalCode": "",
+        "city": "Langkawi",
+        "district": "",
+        "state": "Kedah",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 6.291,
+        "longitude": 99.726
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p29",
+      "active": true,
+      "name": "Kuah food and town walk",
+      "description": "Explore the island’s main town and local eating options.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Kuah food and town walk",
+        "line2": "",
+        "postalCode": "",
+        "city": "Langkawi",
+        "district": "",
+        "state": "Kedah",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 6.315,
+        "longitude": 99.851
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p30",
+      "active": true,
+      "name": "Gua Kelam",
+      "description": "A limestone cave outing; verify access before you travel.",
+      "types": [
+        "Nature"
+      ],
+      "address": {
+        "line1": "Gua Kelam",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kaki Bukit",
+        "district": "",
+        "state": "Perlis",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 6.644,
+        "longitude": 100.204
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p31",
+      "active": true,
+      "name": "Kuala Perlis waterfront",
+      "description": "A slower waterfront stop in the coastal town.",
+      "types": [
+        "Hangout"
+      ],
+      "address": {
+        "line1": "Kuala Perlis waterfront",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kuala Perlis",
+        "district": "",
+        "state": "Perlis",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 6.4,
+        "longitude": 100.13
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p32",
+      "active": true,
+      "name": "Kangar food walk",
+      "description": "Discover local food in the state capital.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Kangar food walk",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kangar",
+        "district": "",
+        "state": "Perlis",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 6.441,
+        "longitude": 100.198
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p33",
+      "active": true,
+      "name": "Sultan Ahmad Shah State Mosque",
+      "description": "A city-centre landmark; confirm public visiting arrangements.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Sultan Ahmad Shah State Mosque",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kuantan",
+        "district": "",
+        "state": "Pahang",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 3.807,
+        "longitude": 103.327
+      },
+      "visitMinutes": 75,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p34",
+      "active": true,
+      "name": "Teluk Cempedak",
+      "description": "A coastal walk and beach stop near Kuantan.",
+      "types": [
+        "Beach"
+      ],
+      "address": {
+        "line1": "Teluk Cempedak",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kuantan",
+        "district": "",
+        "state": "Pahang",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 3.813,
+        "longitude": 103.373
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p35",
+      "active": true,
+      "name": "Kuantan town food walk",
+      "description": "Explore local cafés and dishes around town.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Kuantan town food walk",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kuantan",
+        "district": "",
+        "state": "Pahang",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 3.809,
+        "longitude": 103.326
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p36",
+      "active": true,
+      "name": "Pasar Payang",
+      "description": "A market stop for local food, textiles and crafts.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Pasar Payang",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kuala Terengganu",
+        "district": "",
+        "state": "Terengganu",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 5.335,
+        "longitude": 103.137
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p37",
+      "active": true,
+      "name": "Terengganu State Museum",
+      "description": "Set aside time for the state’s cultural collections.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Bukit Losong",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kuala Terengganu",
+        "district": "",
+        "state": "Terengganu",
+        "country": "Malaysia",
+        "isArea": false,
+        "sourceUrl": "https://mbkt.terengganu.gov.my/en/visitors/places-interest/state-museum"
+      },
+      "coordinates": {
+        "latitude": 5.318,
+        "longitude": 103.102
+      },
+      "visitMinutes": 150,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p38",
+      "active": true,
+      "name": "Kampung Cina",
+      "description": "Explore heritage streets and riverside surroundings.",
+      "types": [
+        "Hangout"
+      ],
+      "address": {
+        "line1": "Kampung Cina",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kuala Terengganu",
+        "district": "",
+        "state": "Terengganu",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 5.333,
+        "longitude": 103.133
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p39",
+      "active": true,
+      "name": "Siti Khadijah Market",
+      "description": "A colourful market with local produce, snacks and specialities.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Siti Khadijah Market",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kota Bharu",
+        "district": "",
+        "state": "Kelantan",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 6.132,
+        "longitude": 102.239
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p40",
+      "active": true,
+      "name": "Istana Jahar",
+      "description": "Explore Kelantan’s traditions; confirm exhibition access first.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Istana Jahar",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kota Bharu",
+        "district": "",
+        "state": "Kelantan",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 6.134,
+        "longitude": 102.238
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p41",
+      "active": true,
+      "name": "Pantai Cahaya Bulan",
+      "description": "An unhurried coastal stop; sea conditions can be rough.",
+      "types": [
+        "Beach"
+      ],
+      "address": {
+        "line1": "Pantai Cahaya Bulan",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kota Bharu",
+        "district": "",
+        "state": "Kelantan",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 6.226,
+        "longitude": 102.281
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p42",
+      "active": true,
+      "name": "Sabah State Museum",
+      "description": "An introduction to Sabah’s history and cultural heritage.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Jalan Muzium",
+        "line2": "",
+        "postalCode": "88300",
+        "city": "Kota Kinabalu",
+        "district": "",
+        "state": "Sabah",
+        "country": "Malaysia",
+        "isArea": false,
+        "sourceUrl": "https://bip.sabah.gov.my/page.php?menu=SAMBUNGAN+SENARAI+KEUTAMAAN+NEGERI+SABAH&page=direktori&sub=KETUA-KETUA+JABATAN+NEGERI+SABAH"
+      },
+      "coordinates": {
+        "latitude": 5.96,
+        "longitude": 116.073
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p43",
+      "active": true,
+      "name": "Tanjung Aru Beach",
+      "description": "Leave room for a coastal evening; sunsets depend on weather.",
+      "types": [
+        "Beach"
+      ],
+      "address": {
+        "line1": "Tanjung Aru Beach",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kota Kinabalu",
+        "district": "",
+        "state": "Sabah",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 5.949,
+        "longitude": 116.047
+      },
+      "visitMinutes": 120,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p44",
+      "active": true,
+      "name": "Kota Kinabalu waterfront food area",
+      "description": "Explore town food options and verify vendor opening hours.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Kota Kinabalu waterfront food area",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kota Kinabalu",
+        "district": "",
+        "state": "Sabah",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 5.978,
+        "longitude": 116.071
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p45",
+      "active": true,
+      "name": "Borneo Cultures Museum",
+      "description": "Make time for galleries introducing Borneo’s cultures.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Jalan Tun Abang Haji Openg",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kuching",
+        "district": "",
+        "state": "Sarawak",
+        "country": "Malaysia",
+        "isArea": false,
+        "sourceUrl": "https://museum.sarawak.gov.my/web/subpage/webpage_view/169"
+      },
+      "coordinates": {
+        "latitude": 1.553,
+        "longitude": 110.344
+      },
+      "visitMinutes": 150,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p46",
+      "active": true,
+      "name": "Kuching Waterfront",
+      "description": "A riverside walk through the city centre.",
+      "types": [
+        "Hangout"
+      ],
+      "address": {
+        "line1": "Kuching Waterfront",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kuching",
+        "district": "",
+        "state": "Sarawak",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 1.56,
+        "longitude": 110.346
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p47",
+      "active": true,
+      "name": "Kuching food walk",
+      "description": "Look for Sarawak laksa and other local dishes; verify ingredients.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Kuching food walk",
+        "line2": "",
+        "postalCode": "",
+        "city": "Kuching",
+        "district": "",
+        "state": "Sarawak",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 1.557,
+        "longitude": 110.346
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p48",
+      "active": true,
+      "name": "Sarawak Cultural Village",
+      "description": "A cultural outing outside Kuching; check programmes and transport.",
+      "types": [
+        "Attraction"
+      ],
+      "address": {
+        "line1": "Sarawak Cultural Village",
+        "line2": "",
+        "postalCode": "",
+        "city": "Damai",
+        "district": "",
+        "state": "Sarawak",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 1.749,
+        "longitude": 110.316
+      },
+      "visitMinutes": 210,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p49",
+      "active": true,
+      "name": "Labuan War Cemetery",
+      "description": "A quiet place of remembrance. Visit respectfully.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "Jalan Tanjung Batu",
+        "line2": "",
+        "postalCode": "87000",
+        "city": "Labuan",
+        "district": "",
+        "state": "Labuan",
+        "country": "Malaysia",
+        "isArea": false,
+        "sourceUrl": "https://www.malaysia.travel/index.php/explore/the-labuan-war-cemetery-a-journey-through-north-borneo-s-history"
+      },
+      "coordinates": {
+        "latitude": 5.286,
+        "longitude": 115.261
+      },
+      "visitMinutes": 75,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p50",
+      "active": true,
+      "name": "The Chimney",
+      "description": "Explore a distinctive island heritage landmark.",
+      "types": [
+        "Historical"
+      ],
+      "address": {
+        "line1": "The Chimney",
+        "line2": "",
+        "postalCode": "",
+        "city": "Labuan",
+        "district": "",
+        "state": "Labuan",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 5.382,
+        "longitude": 115.25
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    },
+    {
+      "id": "p51",
+      "active": true,
+      "name": "Labuan town food walk",
+      "description": "A flexible stop for local cafés and food.",
+      "types": [
+        "Food"
+      ],
+      "address": {
+        "line1": "Labuan town food walk",
+        "line2": "",
+        "postalCode": "",
+        "city": "Bandar Labuan",
+        "district": "",
+        "state": "Labuan",
+        "country": "Malaysia",
+        "isArea": true,
+        "sourceUrl": ""
+      },
+      "coordinates": {
+        "latitude": 5.278,
+        "longitude": 115.242
+      },
+      "visitMinutes": 90,
+      "website": "",
+      "sourceUrl": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/",
+      "lastVerified": "",
+      "fees": {
+        "status": "unknown",
+        "currency": "MYR",
+        "rates": [],
+        "notes": "",
+        "sourceUrl": "",
+        "lastVerified": ""
+      }
+    }
+  ]
+}

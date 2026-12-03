@@ -1,0 +1,91 @@
+{
+  "id": "example-only-not-a-real-venue",
+  "active": false,
+  "name": "Example park — replace before publishing",
+  "description": "Fictional training record. Replace every detail before using this as a real listing.",
+  "types": [
+    "Nature"
+  ],
+  "address": {
+    "line1": "Example address — replace this",
+    "line2": "",
+    "postalCode": "07000",
+    "city": "Langkawi",
+    "district": "Langkawi",
+    "state": "Kedah",
+    "country": "Malaysia",
+    "isArea": true,
+    "sourceUrl": ""
+  },
+  "coordinates": {
+    "latitude": null,
+    "longitude": null
+  },
+  "visitMinutes": 90,
+  "website": "",
+  "sourceUrl": "",
+  "lastVerified": "",
+  "fees": {
+    "status": "rates",
+    "currency": "MYR",
+    "rates": [
+      {
+        "label": "Adult",
+        "visitorGroup": "local",
+        "ageMin": 18,
+        "ageMax": 59,
+        "amount": 10,
+        "unit": "per person",
+        "notes": ""
+      },
+      {
+        "label": "Child",
+        "visitorGroup": "local",
+        "ageMin": 5,
+        "ageMax": 17,
+        "amount": 5,
+        "unit": "per person",
+        "notes": ""
+      },
+      {
+        "label": "Senior",
+        "visitorGroup": "local",
+        "ageMin": 60,
+        "ageMax": null,
+        "amount": 5,
+        "unit": "per person",
+        "notes": ""
+      },
+      {
+        "label": "Adult",
+        "visitorGroup": "foreigner",
+        "ageMin": 18,
+        "ageMax": null,
+        "amount": 20,
+        "unit": "per person",
+        "notes": ""
+      },
+      {
+        "label": "Child",
+        "visitorGroup": "foreigner",
+        "ageMin": 5,
+        "ageMax": 17,
+        "amount": 10,
+        "unit": "per person",
+        "notes": ""
+      },
+      {
+        "label": "Young child",
+        "visitorGroup": "all",
+        "ageMin": 0,
+        "ageMax": 4,
+        "amount": 0,
+        "unit": "per person",
+        "notes": ""
+      }
+    ],
+    "notes": "EXAMPLE PRICES ONLY — not real venue fees.",
+    "sourceUrl": "",
+    "lastVerified": ""
+  }
+}

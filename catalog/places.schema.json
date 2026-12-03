@@ -1,0 +1,325 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Trip Malaysia place catalogue",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "places"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "places": {
+      "type": "array",
+      "maxItems": 5000,
+      "items": {
+        "$ref": "#/$defs/place"
+      }
+    }
+  },
+  "$defs": {
+    "address": {
+      "type": "object",
+      "required": [
+        "line1",
+        "line2",
+        "postalCode",
+        "city",
+        "district",
+        "state",
+        "country",
+        "isArea",
+        "sourceUrl"
+      ],
+      "properties": {
+        "line1": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "line2": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "postalCode": {
+          "type": "string",
+          "pattern": "^(\\d{5})?$"
+        },
+        "city": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "district": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "state": {
+          "enum": [
+            "Kuala Lumpur",
+            "Selangor",
+            "Putrajaya",
+            "Negeri Sembilan",
+            "Melaka",
+            "Johor",
+            "Perak",
+            "Penang",
+            "Kedah",
+            "Perlis",
+            "Pahang",
+            "Terengganu",
+            "Kelantan",
+            "Sabah",
+            "Sarawak",
+            "Labuan"
+          ]
+        },
+        "country": {
+          "const": "Malaysia"
+        },
+        "isArea": {
+          "type": "boolean"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "maxLength": 1000,
+          "pattern": "^(https?://.*)?$"
+        }
+      }
+    },
+    "rate": {
+      "type": "object",
+      "required": [
+        "label",
+        "visitorGroup",
+        "ageMin",
+        "ageMax",
+        "amount",
+        "unit",
+        "notes"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "visitorGroup": {
+          "enum": [
+            "all",
+            "local",
+            "foreigner"
+          ]
+        },
+        "ageMin": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 150
+        },
+        "ageMax": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 150
+        },
+        "amount": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100000,
+          "multipleOf": 0.01
+        },
+        "unit": {
+          "enum": [
+            "per person",
+            "per night",
+            "per room / night",
+            "per group",
+            "per vehicle",
+            "per entry"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 500
+        }
+      }
+    },
+    "fees": {
+      "type": "object",
+      "required": [
+        "status",
+        "currency",
+        "rates",
+        "notes",
+        "sourceUrl",
+        "lastVerified"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "unknown",
+            "free",
+            "rates"
+          ]
+        },
+        "currency": {
+          "const": "MYR"
+        },
+        "rates": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "$ref": "#/$defs/rate"
+          }
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "sourceUrl": {
+          "type": "string",
+          "maxLength": 1000,
+          "pattern": "^(https?://.*)?$"
+        },
+        "lastVerified": {
+          "type": "string",
+          "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "rates"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "rates": {
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "rates": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "place": {
+      "type": "object",
+      "required": [
+        "id",
+        "active",
+        "name",
+        "description",
+        "types",
+        "address",
+        "coordinates",
+        "visitMinutes",
+        "website",
+        "sourceUrl",
+        "lastVerified",
+        "fees"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+        },
+        "active": {
+          "type": "boolean"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "types": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "Food",
+              "Accommodation",
+              "Historical",
+              "Mall",
+              "Beach",
+              "Mountain",
+              "Nature",
+              "Attraction",
+              "Hangout",
+              "Other"
+            ]
+          }
+        },
+        "address": {
+          "$ref": "#/$defs/address"
+        },
+        "coordinates": {
+          "type": "object",
+          "required": [
+            "latitude",
+            "longitude"
+          ],
+          "properties": {
+            "latitude": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": -90,
+              "maximum": 90
+            },
+            "longitude": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": -180,
+              "maximum": 180
+            }
+          }
+        },
+        "visitMinutes": {
+          "type": "integer",
+          "minimum": 15,
+          "maximum": 480
+        },
+        "website": {
+          "type": "string",
+          "maxLength": 1000,
+          "pattern": "^(https?://.*)?$"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "maxLength": 1000,
+          "pattern": "^(https?://.*)?$"
+        },
+        "lastVerified": {
+          "type": "string",
+          "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+        },
+        "fees": {
+          "$ref": "#/$defs/fees"
+        }
+      }
+    }
+  }
+}

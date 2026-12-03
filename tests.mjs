@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import {buildPlan,dayCount} from './planner.mjs';
 import {places,states} from './data.mjs';
-import worker from './worker/index.mjs';
+import {createWorker} from './worker/index.mjs';
+import catalogue from './catalog/places.json' with {type:'json'};
+const worker=createWorker(async()=>catalogue);
 const base={start:'2027-01-01',end:'2027-01-05',states:['Kuala Lumpur','Melaka'],selected:places.filter(p=>['Kuala Lumpur','Melaka'].includes(p.state)).map(p=>p.id),pace:'balanced',transport:'car'};
 assert.equal(dayCount('2028-02-28','2028-03-01'),3);
 for(const dates of [['2027-02-30','2027-03-01'],['2027-01-04','2027-01-01'],['2027-01-01','2027-03-01'],['','']])assert.throws(()=>dayCount(...dates));
