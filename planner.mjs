@@ -29,7 +29,7 @@ export function buildPlan(input){
    }if(!placed)unscheduled.push(place);
   }previous=items.at(-1);
  }
- for(const d of days){if(!d.events.length){d.state=d.state||usedStates.at(-1);d.events.push({time:540,title:'A day with room to explore',detail:'No selected stops are assigned. Use this for arrival, departure, rest, or add more favourites.',type:'free'});}else if(d.stops){d.events.push({time:Math.min(d.cursor+30,1110),title:'Free time / dinner',detail:'Keep the rest of the day flexible. Confirm your overnight stay and next day’s transport.',type:'free'});}}
+ for(const d of days){if(!d.events.length){d.state=d.state||usedStates.at(-1);d.events.push({time:540,title:'A day with room to explore',detail:'No selected stops are assigned. Use this for arrival, departure, rest, or add more favourites.',type:'free'});}else if(d.stops){d.events.push({time:Math.min(d.cursor+30,1110),title:'Free time, meals & rest',detail:'Keep the rest of the day flexible. Confirm your overnight stay and next day’s transport.',type:'free'});}}
  if(unscheduled.length)warnings.push(unscheduled.length+' selected places did not fit. They are listed below, not silently removed. Add days, reduce stops, or change your route.');
  if(usedStates.length<order.length)warnings.push('Some chosen destinations have no selected places and were not added to the route.');
  if(input.transport==='public')warnings.push('Public transport times are estimates only. Some places may need a taxi or a booked transfer.');
