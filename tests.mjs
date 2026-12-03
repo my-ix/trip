@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {buildPlan,dayCount} from './planner.mjs';
+import {places,states} from './data.mjs';
+import worker from './worker/index.mjs';
+const base={start:'2027-01-01',end:'2027-01-05',states:['Kuala Lumpur','Melaka'],selected:places.filter(p=>['Kuala Lumpur','Melaka'].includes(p.state)).map(p=>p.id),pace:'balanced',transport:'car'};
+assert.equal(dayCount('2028-02-28','2028-03-01'),3);
+for(const dates of [['2027-02-30','2027-03-01'],['2027-01-04','2027-01-01'],['2027-01-01','2027-03-01'],['','']])assert.throws(()=>dayCount(...dates));
+assert.throws(()=>buildPlan({...base,selected:[]}));
+const plan=buildPlan(base);assert.equal(plan.days.length,5);const scheduled=plan.days.flatMap(d=>d.events.filter(e=>e.place).map(e=>e.place.id));assert.equal(new Set(scheduled).size,scheduled.length);assert.deepEqual([...scheduled,...plan.unscheduled.map(p=>p.id)].sort(),[...base.selected].sort());
+for(const d of plan.days){let last=0;for(const e of d.events){assert(e.time>=last);last=e.time;if(e.place)assert(e.time+e.place.minutes<=1080);}}
+const short=buildPlan({...base,end:base.start});assert(short.unscheduled.length>0);assert.equal(short.days.length,1);
+const east=buildPlan({...base,end:'2027-01-10',states:['Kuala Lumpur','Sabah'],selected:places.filter(p=>['Kuala Lumpur','Sabah'].includes(p.state)).map(p=>p.id)});assert(east.days.some(d=>d.events.length===1&&d.events[0].type==='transfer'));
+assert.equal(states.length,16);assert.equal(new Set(places.map(p=>p.id)).size,places.length);for(const s of states)assert(places.some(p=>p.state===s.name));
+const headers={Origin:'https://trip.null.my','Content-Type':'application/json'};const req=(data,origin)=>new Request('https://example.com/advice',{method:'POST',headers:{...headers,...(origin?{Origin:origin}:{})},body:JSON.stringify(data)});
+assert.equal((await worker.fetch(req({}),{})).status,503);
+assert.equal((await worker.fetch(req({},'https://evil.example'),{AI:{}})).status,403);
+assert.equal((await worker.fetch(req({route:['Bogus'],places:[]}),{AI:{}})).status,400);
+const valid={start:base.start,end:base.end,pace:'balanced',transport:'car',route:['Kuala Lumpur'],places:['Merdeka Square']};
+assert.equal((await worker.fetch(req(valid),{AI:{run:async()=>{throw Error('free quota exhausted');}}})).status,503);
+const ok=await worker.fetch(req(valid),{AI:{run:async()=>({response:'Check the weather and venue hours.'})}});assert.equal(ok.status,200);assert.match((await ok.json()).advice,/weather/);
+console.log('Passed: date validation, all-state coverage, schedule accounting, capacity overflow, travel days, origin checks, AI quota fallback and AI success.');
