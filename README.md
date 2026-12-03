@@ -33,3 +33,7 @@ Print / Save PDF uses the browser print dialogue. Download exports a plain-text 
 Add verified place-specific sources and more destinations, accurate public transport/ferry journeys, airport timing, language support and accessibility filters. Any live search integration needs a separately verified free service and a usable fallback.
 
 References: [Workers AI pricing](https://developers.cloudflare.com/workers-ai/platform/pricing/), [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages).
+
+## Place addresses and maps
+
+Every directory place shows a clickable address or named area in the cards and itinerary. `locations.mjs` stores sourced addresses where available; remaining entries show the named place and locality, clearly labelled Location / area. These are not surveyed entrance pins. Google Maps search links use the place name plus address, require no API key or billing, and appear in text downloads. New directory places automatically receive a locality link; add a sourced address in `locations.mjs` to improve it.
